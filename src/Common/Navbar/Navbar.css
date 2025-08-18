@@ -1,0 +1,205 @@
+.logo{
+    height: 20px;
+    width: 60px;
+}
+.Rightpart{
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+    /* margin-left: 20px; */
+}
+.ulpart ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.Leftpart{
+    display: flex;
+    gap: 15px;
+    /* justify-content: center; */
+    align-items: center;
+    /* margin-right: 25px; */
+    margin-top: 20px;
+    position: relative;
+}
+.mainnav{
+    position: relative;
+}
+.navpart{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+     /* margin-top: 20px; */
+     position:fixed;
+     z-index: 2;
+     height: 90px;
+     width: 100%;
+     background-color: black;
+
+}
+.imgparadiv{
+    position: relative;
+}
+.imgparadiv div{
+    position: absolute;
+    top: 100%;
+    right:  90%;
+    display: none;
+}
+/* .allicons{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    position: relative;
+
+} */
+/* .para1{
+    position: absolute;
+    top: 60%;
+    right: 30%;
+    margin-top: 30px;
+    z-index: 1;
+    display: none;
+    
+} */
+/* .Leftpart:hover .para1{
+    display: block;
+} */
+ .para1{
+    cursor: pointer;
+    font-weight: bold;
+ }
+.largedivs{
+    position: relative;
+}
+.smalldivs{
+    position: absolute;
+    bottom: 10%;
+}
+.miniimg{
+    height: 200px;
+    width: 350px;
+    margin-left: 40px;
+}
+.largedivs .mainimg{
+    margin-top: 3px;
+    padding: 10px;
+    width: 100%;
+    mask-image: linear-gradient(to left, transparent , black , 75%);
+    -weblit-mask-image: linear-gradient(to left, transparent , black , 75%);
+
+}
+.para2{
+    font-size: larger;
+    /* font-weight: bold; */
+    margin-left: 30px;
+}
+
+.btn1{
+    height: 30px;
+    width: 90px;
+    font-size: medium;
+    padding: 5px;
+      border: none;
+    outline: none;
+    border-radius: 5%;
+    
+}
+.youtubeicon{
+    height: 20px;
+    width: 20px;
+    position: absolute;
+    left: 0%;
+    top: 20%;
+    margin-left: 5px;
+    /* background-color: black; */
+}
+.btnicon1{
+    margin-left: 20px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    
+}
+.btn2{
+      height: 30px;
+    width: 130px;
+    font-size: medium;
+    padding: 5px;
+     color: #fff;
+    background-color: #ffffff4f;
+    border: none;
+    outline: none;
+    border-radius: 5%;
+
+}
+
+.btnicon2{
+      margin-left: 20px;
+    position: relative;
+    display: flex;
+    align-items: center;
+
+}
+.infoicon{
+     height: 20px;
+    width: 20px;
+    position: absolute;
+    left: 0%;
+    top: 20%;
+    margin-left: 5px;
+
+}
+.btnsdiv{
+    display: flex;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+@media (max-width:1000px) {
+    .Rightpart .ulpart ul{
+        display: none;
+    }
+    .mainpart .navpart{
+        gap: 20px;
+    }
+    .mainpart .navpart .Leftpart{
+        margin-right: 0px;
+    }
+    
+}
+@media (max-width:1029.33px) {
+    .largedivs .smalldivs .miniimg{
+        height: 150px;
+        width: 150px;
+    }
+    .largedivs .smalldivs .para2{
+        font-size: 19px;
+    }
+    
+}
+@media (max-width:970px) {
+    .largedivs .smalldivs .para2{
+        font-size: 14px;
+    }
+    
+}
+@media (max-width:740px) {
+    .largedivs .smalldivs .para2{
+        font-size: 12px;
+        font-weight: 400px;
+    }
+    
+}
+@media (max-width:648px) {
+    .largedivs .smalldivs .para2{
+        font-size: 10px;
+        font-weight: 400px;
+    }
+    
+}
+@media (max-width:370px) {
+    .largedivs .smalldivs .para2{
+       display: none;
+    }
+}

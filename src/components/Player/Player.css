@@ -1,0 +1,36 @@
+.maindiv{
+    display: flex;
+    flex-direction: column;
+    /* height: 100vh;
+    width: 100vw; */
+}
+.imgdiv{
+    height: 40px;
+    width: 40px;
+    margin-top: 20px;
+    margin-left: 8px;
+    cursor: pointer;
+
+}
+.mainimg{
+    width: 100%;
+    height: 80vh;
+}
+
+.paradivs {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    /* margin-top: 150px; */
+    margin-top: 20px;
+    padding: 8px;
+}
+/* .mainimg{
+    height: 600px;
+    width: 100vw;
+} */
+ .playerdiv{
+    height: 100vh;
+    width: 100%;
+ }

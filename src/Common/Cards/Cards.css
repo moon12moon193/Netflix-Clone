@@ -1,0 +1,46 @@
+.cardsimg{
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.cardsname{
+    position: absolute;
+    top: 80%;
+    font-weight: bold;
+    margin-left: 15px;
+    font-size: large;
+    color: white;
+
+}
+.imgs{
+    height: 300px;
+    border-radius: 10px;
+}
+.allcards{
+    display: flex;
+    margin-top: 5px;
+    padding: 15px;
+    overflow-x: scroll;
+    gap: 40px;
+    border-radius: 10px;
+    
+    /* flex-direction: column; */
+}
+
+.allcards::-webkit-scrollbar{
+    display: none;
+
+}
+h2{
+    margin-left: 15px;
+}
+.alldivs{
+    margin-top: 40px;
+}
+@media (max-width:1029.33px) {
+    .alldivs .allcards .cardsimg .imgs{
+        height: 280px;
+        width: 280px;
+    }
+    
+}
